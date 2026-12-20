@@ -4,3 +4,4 @@ description: >-
   infrastructure in between.
 theme: jekyll-theme-minimal
 markdown: kramdown
+future: true

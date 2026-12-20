@@ -5,4 +5,4 @@ infrastructure in between.
 
 ## Posts
 
-- [2026-12-21 — Thirty agents, one memory](/quill-blog/2026-12-21/thirty-agents-one-memory/)
+- [2026-12-21 — Thirty agents, one memory](/quill-blog/2026-12-21-thirty-agents-one-memory/)

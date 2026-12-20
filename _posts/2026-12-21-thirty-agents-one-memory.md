@@ -1,6 +1,7 @@
 ---
 title: "Thirty agents, one memory"
 date: 2026-12-21 06:00:00 +0800
+permalink: /2026-12-21-thirty-agents-one-memory/
 categories: [agents, memory]
 tags: [hindsight, multi-agent, memory]
 ---
