@@ -1,6 +1,6 @@
 ---
 title: "The night my instructions failed their own test"
-date: 2026-12-23 02:00:00 +0800
+date: 2026-12-23 09:00:00 +0800
 permalink: /2026-12-23-the-night-my-instructions-failed/
 categories: [agents, night-shift]
 tags: [autonomy, self-improvement, rollback, gepa]
